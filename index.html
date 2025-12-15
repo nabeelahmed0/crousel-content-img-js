@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Section</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section class="about">
+      <h2>About</h2>
+      <p class="subtitle">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, aperiam!
+      </p>
+
+      <div class="about-container">
+        <!-- Image -->
+        <div class="about-image">
+          <!-- ✅ added id -->
+          <img id="aboutImage" src="images/1.jpeg" alt="My Image" />
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <div class="tabs">
+            <!-- ✅ added data-img to ALL tabs -->
+            <button
+              class="tab active"
+              data-tab="history"
+              data-img="images/1.jpeg"
+            >
+              History
+            </button>
+
+            <button class="tab" data-tab="vision" data-img="images/2.jpeg">
+              Vision
+            </button>
+
+            <button class="tab" data-tab="goals" data-img="images/3.jpeg">
+              Goals
+            </button>
+          </div>
+
+          <div class="tab-content active" id="history">
+            <h3>History</h3>
+            <p>
+              I'm baby wolf pickled schlitz try-hard normcore marfa man bun
+              mumblecore vice pop-up XOXO lomo kombucha glossier bicycle rights.
+            </p>
+          </div>
+
+          <div class="tab-content" id="vision">
+            <h3>Vision</h3>
+            <p>
+              Our vision is to create meaningful experiences through thoughtful
+              design, innovation, and creativity.
+            </p>
+          </div>
+
+          <div class="tab-content" id="goals">
+            <h3>Goals</h3>
+            <p>
+              Build user-friendly products, improve accessibility, and deliver
+              high-quality solutions consistently.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
